@@ -1,2 +1,4 @@
-DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,aaplimg.com
+DOMAIN-KEYWORD,apple.com
+DOMAIN-SUFFIX,apple-mapkit.com
 DOMAIN-SUFFIX,mzstatic.com
